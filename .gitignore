@@ -8,3 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Fetched data, not code
+data/*.csv

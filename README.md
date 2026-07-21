@@ -13,4 +13,10 @@ data before we ever risk building a live trading model on it.
 3. Join + label
 4. EDA — is there a real signal, above buy-and-hold baseline?
 
+**Layout:**
+- `fetch_data/` — scripts that call Hyperliquid/news APIs and save results
+- `data/` — the saved parquet/csv files, no code here
+- `eda/` — notebooks that read from `data/`
+- `models/` — open-weight model files + training scripts, later
+
 Related: `../LLM-Fun` (Rust live ingestion pipeline, separate repo, no shared code).
